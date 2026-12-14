@@ -1,7 +1,7 @@
 // counter.vapecru.it — copia offline.
 // Con la rete prende SEMPRE la versione più nuova (così i soci sono aggiornati subito);
 // senza rete usa l'ultima copia salvata nel dispositivo.
-const CACHE = "cru-online-1822a77aa7";
+const CACHE = "cru-online-a9e4016b5a";
 const FILES = ["./", "index.html", "app.enc.json", "keys.json", "manifest.webmanifest", "logo.svg",
   "apple-touch-icon.png", "icon-192.png", "icon-512.png"];
 
